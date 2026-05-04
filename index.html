@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLearn - Master Skills Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Edu<span>Learn</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="nav-cta">Join Now</a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Learn New Skills Online</h1>
+      <p>Upgrade your future with the best online courses and expert mentors.</p>
+      <button onclick="showMessage()">Start Learning</button>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="courses" id="courses">
+    <h2>Popular Courses</h2>
+    <div class="course-container">
+      <div class="course-card">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, JavaScript and build websites.</p>
+        <button onclick="enrollCourse('Web Development')">Enroll Now</button>
+      </div>
+      <div class="course-card">
+        <h3>Python Programming</h3>
+        <p>Master Python for coding, automation and AI.</p>
+        <button onclick="enrollCourse('Python Programming')">Enroll Now</button>
+      </div>
+      <div class="course-card">
+        <h3>Data Science</h3>
+        <p>Analyze data and create smart solutions.</p>
+        <button onclick="enrollCourse('Data Science')">Enroll Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      EduLearn is an online learning platform that helps students gain real-world skills 
+      through interactive courses, practical projects, and expert guidance.
+    </p>
+</section>
+
+<!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About EduLearn</h3>
+        <p>Your platform for quality online education and skill development.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <p>Email: hello@edulearn.com</p>
+        <p>Phone: +1 (800) 123-4567</p>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <p class="copyright">© 2026 EduLearn. All Rights Reserved to Diya Sonawane.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
